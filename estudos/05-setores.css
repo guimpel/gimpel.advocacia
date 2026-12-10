@@ -1,0 +1,30 @@
+/* GIMPEL — estudo cromático 05. Complemento da versão 04.
+Proposta privada; não altera a matriz ou ativa publicação.
+Aplicar após o CSS da versão 04. Alternativa B: body class="editorial".
+Os HTML completos com imagens incorporadas foram entregues separadamente. */
+[data-sector=energia],#energia{--surface:#F7F1E9;--active:#70593A;--edge:#B6A186}
+[data-sector=telecom],#telecom{--surface:#E1EEF0;--active:#206F77;--edge:#7BAFB5}
+[data-sector=tecnologia],#tecnologia{--surface:#CBDEEB;--active:#284F69;--edge:#6496B9}
+[data-sector=seguros],#seguros{--surface:#DFE7EC;--active:#02203B;--edge:#64717D}
+[data-sector=educacao],#educacao{--surface:#EBF3F9;--active:#387298;--edge:#9BBCD5}
+.sector[data-sector]{background:var(--surface);border:0;border-top:1px solid var(--active);min-height:230px;padding:24px 20px;justify-content:space-between;gap:24px;transition:background-color .32s,color .32s;position:relative}
+.sector[data-sector]::after{content:"";display:block;width:36px;height:5px;border-block:1px solid var(--active);margin-top:7px;transition:width .32s,border-color .32s}
+.sector[data-sector] h3{font-weight:400;font-size:clamp(20px,1.8vw,28px);line-height:1.13;hyphens:auto}
+.sector[data-sector] p{font-size:14px;color:var(--ink)}
+@media (hover:hover){.sector[data-sector]:hover{background:var(--active);color:white}.sector[data-sector]:hover p{color:white}.sector[data-sector]:hover::after{width:64px;border-color:white}}
+.sector[data-sector]:focus-visible,.sector[data-sector].selected{background:var(--active);color:white}
+.sector[data-sector]:focus-visible p,.sector[data-sector].selected p{color:white}
+.sector[data-sector]:focus-visible::after,.sector[data-sector].selected::after{border-color:white;width:64px}
+#detalhes details[id]{background:var(--surface);border-top:1px solid var(--active)}
+#detalhes details[id] summary{color:var(--active);font-weight:700}
+#detalhes details[id][open]{border-left:3px solid var(--active)}
+#detalhes details[id] summary:hover,#detalhes details[id] summary:focus-visible{background:var(--active);color:white}
+#detalhes details[id] .text-link{color:var(--active);border-color:var(--active)}
+body.editorial .cards{display:grid;grid-template-columns:1fr;gap:0;border-bottom:1px solid var(--line)}
+body.editorial .sector[data-sector]{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 64px;align-items:center;min-height:90px;padding:20px 24px;gap:24px;border-top:1px solid var(--edge)}
+body.editorial .sector[data-sector]::after{justify-self:end;margin:0}
+body.editorial .sector[data-sector] h3{font-size:clamp(22px,2.4vw,36px)}
+body.editorial .sector[data-sector] p{font-size:15px}
+@media(max-width:950px){.sector[data-sector]{min-height:164px;padding:18px 14px;gap:16px}body.editorial .sector[data-sector]{grid-template-columns:1fr 36px;gap:8px 12px;padding:19px 16px}body.editorial .sector[data-sector] h3{grid-column:1;grid-row:1}body.editorial .sector[data-sector] p{grid-column:1;grid-row:2}body.editorial .sector[data-sector]::after{grid-column:2;grid-row:1/3;max-width:36px}}
+@media(max-width:370px){.sector[data-sector]{min-height:125px}}
+@media(prefers-reduced-motion:reduce){.sector[data-sector],.sector[data-sector]::after{transition:none!important}}
