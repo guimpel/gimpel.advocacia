@@ -1,0 +1,58 @@
+{
+  "pages": [
+    "energia-eletrica.html",
+    "telecomunicacoes.html",
+    "tecnologia-industria.html",
+    "seguros-sinistros.html",
+    "educacao-superior.html",
+    "direito-civil.html",
+    "direito-familia.html",
+    "direito-trabalho.html",
+    "direito-educacional.html",
+    "direito-penal.html",
+    "direito-penal-militar.html",
+    "competencia-prova-tecnica.html",
+    "competencia-nexo-causal.html",
+    "competencia-contratos-regulacao.html",
+    "competencia-analise-quantitativa.html",
+    "competencia-impactos-economicos.html",
+    "competencia-questoes-educacionais.html"
+  ],
+  "articles": [
+    {
+      "file": "energia-eletrica.html",
+      "category": "Energia elétrica",
+      "title": "Quando uma falha elétrica se torna prova jurídica.",
+      "description": "Dano, causa e responsabilidade no setor elétrico: por que o Direito precisa dialogar com a engenharia, a matemática e as finanças.",
+      "status": "Texto editorial para revisão profissional"
+    },
+    {
+      "file": "telecomunicacoes.html",
+      "category": "Telecomunicações",
+      "title": "O Direito diante da complexidade das redes móveis.",
+      "description": "Da propagação de ondas à prova judicial: uma análise das controvérsias do setor de telecomunicações a partir de casos e projetos públicos da TIM.",
+      "status": "Texto editorial para revisão profissional"
+    },
+    {
+      "file": "tecnologia-industria.html",
+      "category": "Tecnologia e indústria",
+      "title": "Da falha tecnológica à responsabilidade jurídica.",
+      "description": "Como a engenharia, a matemática e as finanças contribuem para interpretar conflitos industriais e tecnológicos.",
+      "status": "Texto editorial para revisão profissional"
+    },
+    {
+      "file": "seguros-sinistros.html",
+      "category": "Seguros e sinistros",
+      "title": "Entre a ocorrência do sinistro e o dever de indenizar.",
+      "description": "A análise do risco segurado exige a articulação entre Direito, engenharia, matemática e avaliação econômico-contábil.",
+      "status": "Texto editorial para revisão profissional"
+    },
+    {
+      "file": "educacao-superior.html",
+      "category": "Educação superior",
+      "title": "A educação superior entre a autonomia acadêmica e a responsabilidade institucional.",
+      "description": "Direito, gestão, avaliação quantitativa e tecnologia na interpretação dos desafios das instituições de ensino superior.",
+      "status": "Texto editorial para revisão profissional"
+    }
+  ]
+}
