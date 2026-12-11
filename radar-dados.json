@@ -1,0 +1,190 @@
+{
+  "updated": "2026-12-11",
+  "groups": [
+    {
+      "area": "Energia elétrica",
+      "sources": [
+        [
+          "ANEEL",
+          "https://www.gov.br/aneel/pt-br/assuntos/noticias"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-08",
+          "source": "ANEEL",
+          "title": "Aprovadas as regras de comercialização de energia para 2027",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aprovadas-as-regras-de-comercializacao-para-2027",
+          "summary": "Mudanças aprovadas para aplicação a partir de janeiro de 2027."
+        },
+        {
+          "date": "2026-12-08",
+          "source": "ANEEL",
+          "title": "Consulta pública sobre perdas técnicas da micro e minigeração distribuída",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-debate-atualizacao-do-prodist-para-incorporar-calculo-de-perdas-tecnicas-da-mmgd",
+          "summary": "Revisão proposta da metodologia do Módulo 7 do PRODIST."
+        }
+      ]
+    },
+    {
+      "area": "Telecomunicações",
+      "sources": [
+        [
+          "Anatel",
+          "https://www.gov.br/anatel/pt-br/assuntos/noticias"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-08",
+          "source": "Ministério das Comunicações",
+          "title": "Nova rodada de investimento para expansão de cobertura móvel",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/investimento-de-r-300-milhoes-leva-sinal-de-celular-e-internet-a-mais-de-300-mil-brasileiros-em-areas-sem-cobertura",
+          "summary": "Expansão de infraestrutura em regiões rurais e remotas."
+        }
+      ]
+    },
+    {
+      "area": "Tecnologia e indústria",
+      "sources": [
+        [
+          "CADE",
+          "https://www.gov.br/cade/pt-br/assuntos/noticias/"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-03",
+          "source": "CADE",
+          "title": "Câmara aprova projeto de lei sobre mercados digitais",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia/",
+          "summary": "O projeto amplia a atuação concorrencial prevista para mercados digitais; aprovação na Câmara não equivale à entrada em vigor."
+        }
+      ]
+    },
+    {
+      "area": "Seguros e sinistros",
+      "sources": [
+        [
+          "SUSEP",
+          "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-09",
+          "source": "Ministério da Fazenda",
+          "title": "Regulamentação dos regimes especiais aplicáveis a entidades supervisionadas pela SUSEP",
+          "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsnsp/acesso-a-informacao/noticias/2026/susep-regulamenta-regimes-especiais-aplicaveis-ao-setor-supervisionado",
+          "summary": "Resolução SUSEP 107, de 2 de dezembro, trata de direção fiscal, intervenção e liquidação."
+        }
+      ]
+    },
+    {
+      "area": "Educação superior",
+      "sources": [
+        [
+          "MEC",
+          "https://www.gov.br/mec/pt-br/assuntos/noticias"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-08",
+          "source": "MEC",
+          "title": "Estudo avalia mudanças no ingresso em cursos de licenciatura",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/pe-de-meia-licenciaturas-cresce-40-matriculas-de-estudantes-de-alto-desempenho/",
+          "summary": "Dados sobre o programa Pé-de-Meia Licenciaturas e o perfil dos ingressantes."
+        }
+      ]
+    },
+    {
+      "area": "Direito Civil",
+      "sources": [
+        [
+          "STJ",
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-09",
+          "source": "STJ",
+          "title": "Informativo 913: jurisprudência e regularidade fiscal na partilha",
+          "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&aplicacao=informativo&b=INFJ&i=1&l=25&livre=%22REsp%22&p=true&t=",
+          "summary": "Consulta à edição de 9 de dezembro, que aborda comprovação de regularidade fiscal no arrolamento sumário."
+        }
+      ]
+    },
+    {
+      "area": "Direito de Família",
+      "sources": [
+        [
+          "STJ",
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias?sec=1736134124"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-01",
+          "source": "STJ — índice de notícias",
+          "title": "STJ Notícias aborda efeitos da decisão do STF sobre separação obrigatória de bens após os 70 anos",
+          "url": "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias?sec=1736134124",
+          "summary": "Referência ao noticiário de 1º de dezembro; link para o índice oficial."
+        }
+      ]
+    },
+    {
+      "area": "Direito do Trabalho",
+      "sources": [
+        [
+          "TST",
+          "https://www.tst.jus.br/noticias"
+        ]
+      ],
+      "items": []
+    },
+    {
+      "area": "Direito Educacional",
+      "sources": [
+        [
+          "MEC",
+          "https://www.gov.br/mec/pt-br/assuntos/noticias"
+        ],
+        [
+          "INEP",
+          "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias"
+        ]
+      ],
+      "items": []
+    },
+    {
+      "area": "Direito Penal",
+      "sources": [
+        [
+          "STJ",
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias"
+        ]
+      ],
+      "items": [
+        {
+          "date": "2026-12-01",
+          "source": "STJ",
+          "title": "Recurso adesivo da defesa no processo penal",
+          "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022753",
+          "summary": "Informativo 912 aborda o cabimento da apelação adesiva e o recurso contra a recusa de recebimento."
+        }
+      ]
+    },
+    {
+      "area": "Direito Penal Militar",
+      "sources": [
+        [
+          "STM",
+          "https://www.stm.jus.br/"
+        ]
+      ],
+      "items": []
+    }
+  ]
+}
