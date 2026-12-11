@@ -24,35 +24,60 @@
       "category": "Energia elétrica",
       "title": "Quando uma falha elétrica se torna prova jurídica.",
       "description": "Dano, causa e responsabilidade no setor elétrico: por que o Direito precisa dialogar com a engenharia, a matemática e as finanças.",
-      "status": "Texto editorial para revisão profissional"
+      "status": "Texto editorial para revisão profissional",
+      "titles": {
+        "pt": "Quando uma falha elétrica se torna prova jurídica.",
+        "es": "Cuando un fallo eléctrico se convierte en prueba jurídica.",
+        "en": "When an electrical failure becomes legal evidence."
+      }
     },
     {
       "file": "telecomunicacoes.html",
       "category": "Telecomunicações",
       "title": "O Direito diante da complexidade das redes móveis.",
       "description": "Da propagação de ondas à prova judicial: uma análise das controvérsias do setor de telecomunicações a partir de casos e projetos públicos da TIM.",
-      "status": "Texto editorial para revisão profissional"
+      "status": "Texto editorial para revisão profissional",
+      "titles": {
+        "pt": "O Direito diante da complexidade das redes móveis.",
+        "es": "El Derecho ante la complejidad de las redes móviles.",
+        "en": "Law and the complexity of mobile networks."
+      }
     },
     {
       "file": "tecnologia-industria.html",
       "category": "Tecnologia e indústria",
       "title": "Da falha tecnológica à responsabilidade jurídica.",
       "description": "Como a engenharia, a matemática e as finanças contribuem para interpretar conflitos industriais e tecnológicos.",
-      "status": "Texto editorial para revisão profissional"
+      "status": "Texto editorial para revisão profissional",
+      "titles": {
+        "pt": "Da falha tecnológica à responsabilidade jurídica.",
+        "es": "Del fallo tecnológico a la responsabilidad jurídica.",
+        "en": "From technological failure to legal liability."
+      }
     },
     {
       "file": "seguros-sinistros.html",
       "category": "Seguros e sinistros",
       "title": "Entre a ocorrência do sinistro e o dever de indenizar.",
       "description": "A análise do risco segurado exige a articulação entre Direito, engenharia, matemática e avaliação econômico-contábil.",
-      "status": "Texto editorial para revisão profissional"
+      "status": "Texto editorial para revisão profissional",
+      "titles": {
+        "pt": "Entre a ocorrência do sinistro e o dever de indenizar.",
+        "es": "Entre la ocurrencia del siniestro y el deber de indemnizar.",
+        "en": "Between the occurrence of an insured event and the duty to compensate."
+      }
     },
     {
       "file": "educacao-superior.html",
       "category": "Educação superior",
       "title": "A educação superior entre a autonomia acadêmica e a responsabilidade institucional.",
       "description": "Direito, gestão, avaliação quantitativa e tecnologia na interpretação dos desafios das instituições de ensino superior.",
-      "status": "Texto editorial para revisão profissional"
+      "status": "Texto editorial para revisão profissional",
+      "titles": {
+        "pt": "A educação superior entre a autonomia acadêmica e a responsabilidade institucional.",
+        "es": "La educación superior entre la autonomía académica y la responsabilidad institucional.",
+        "en": "Higher education: between academic autonomy and institutional responsibility."
+      }
     }
   ]
 }
