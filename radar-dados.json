@@ -1,5 +1,6 @@
 {
   "updated": "2026-12-11",
+  "checked_at": "2026-12-11T09:46:24-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -24,7 +25,8 @@
           "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-debate-atualizacao-do-prodist-para-incorporar-calculo-de-perdas-tecnicas-da-mmgd",
           "summary": "Revisão proposta da metodologia do Módulo 7 do PRODIST."
         }
-      ]
+      ],
+      "status": "ANEEL: sem itens datados"
     },
     {
       "area": "Telecomunicações",
@@ -32,6 +34,10 @@
         [
           "Anatel",
           "https://www.gov.br/anatel/pt-br/assuntos/noticias"
+        ],
+        [
+          "Ministério das Comunicações",
+          "https://www.gov.br/mcom/pt-br/noticias"
         ]
       ],
       "items": [
@@ -42,25 +48,63 @@
           "url": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/investimento-de-r-300-milhoes-leva-sinal-de-celular-e-internet-a-mais-de-300-mil-brasileiros-em-areas-sem-cobertura",
           "summary": "Expansão de infraestrutura em regiões rurais e remotas."
         }
-      ]
+      ],
+      "status": "Anatel: indisponível; Ministério das Comunicações: sem itens datados"
     },
     {
       "area": "Tecnologia e indústria",
       "sources": [
         [
           "CADE",
-          "https://www.gov.br/cade/pt-br/assuntos/noticias/"
+          "https://www.gov.br/cade/pt-br/assuntos/noticias"
+        ],
+        [
+          "ANPD",
+          "https://www.gov.br/anpd/pt-br/assuntos/noticias"
+        ],
+        [
+          "STJ",
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias"
         ]
       ],
       "items": [
+        {
+          "date": "2026-12-09",
+          "source": "CADE",
+          "title": "Conselheira Camila Pires Alves é eleita integrante do Bureau do Comitê de Concorrência da OCDE",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/conselheira-camila-pires-alves-e-eleita-integrante-do-bureau-do-comite-de-concorrencia-da-ocde",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-09",
+          "source": "CADE",
+          "title": "Cade e autoridade da concorrência do Quênia assinam Memorando de Entendimento",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-e-autoridade-da-concorrencia-do-quenia-assinam-memorando-de-entendimento",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-04",
+          "source": "CADE",
+          "title": "Dia Mundial da Concorrência: a força dos mercados competitivos",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/dia-mundial-da-concorrencia-a-forca-dos-mercados-competitivos",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
         {
           "date": "2026-12-03",
           "source": "CADE",
           "title": "Câmara aprova projeto de lei sobre mercados digitais",
           "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia/",
           "summary": "O projeto amplia a atuação concorrencial prevista para mercados digitais; aprovação na Câmara não equivale à entrada em vigor."
+        },
+        {
+          "date": "2026-12-03",
+          "source": "CADE",
+          "title": "Aprovação do PL de mercados digitais amplia atuação do Cade na defesa da concorrência",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia",
+          "summary": "Título da fonte oficial. Consulte o documento original."
         }
-      ]
+      ],
+      "status": "CADE: html; ANPD: sem itens datados; STJ: rss"
     },
     {
       "area": "Seguros e sinistros",
@@ -68,6 +112,10 @@
         [
           "SUSEP",
           "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias"
+        ],
+        [
+          "STJ",
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias"
         ]
       ],
       "items": [
@@ -77,8 +125,37 @@
           "title": "Regulamentação dos regimes especiais aplicáveis a entidades supervisionadas pela SUSEP",
           "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsnsp/acesso-a-informacao/noticias/2026/susep-regulamenta-regimes-especiais-aplicaveis-ao-setor-supervisionado",
           "summary": "Resolução SUSEP 107, de 2 de dezembro, trata de direção fiscal, intervenção e liquidação."
+        },
+        {
+          "date": "2026-11-25",
+          "source": "STJ",
+          "title": "Confira as sugestões apresentadas em audiência pública sobre cessão de precatórios previdenciários",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Confira-as-sugestoes-apresentadas-em-audiencia-publica-sobre-cessao-de-precatorios-previdenciarios-.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-25",
+          "source": "STJ",
+          "title": "Acompanhe a transmissão da audiência pública sobre cessão de precatórios previdenciários promovida nesta quarta-feira (25)",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cessao-de-precatorios-previdenciarios-promovida-nesta-quarta.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-24",
+          "source": "STJ",
+          "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-STJ-realiza--nesta-quarta-feira--25---audiencia-publica-sobre-cessao-de-precatorios-previdenciarios.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-12",
+          "source": "STJ",
+          "title": "STJ lança Programa Confiança Digital para unir segurança da informação e governança de tecnologia",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-STJ-lanca-Programa-Confianca-Digital-para-unir-seguranca-da-informacao-e-governanca-de-tecnologia.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
         }
-      ]
+      ],
+      "status": "SUSEP: sem itens datados; STJ: rss"
     },
     {
       "area": "Educação superior",
@@ -86,9 +163,41 @@
         [
           "MEC",
           "https://www.gov.br/mec/pt-br/assuntos/noticias"
+        ],
+        [
+          "INEP",
+          "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias"
         ]
       ],
       "items": [
+        {
+          "date": "2026-12-11",
+          "source": "MEC",
+          "title": "Universidades Transformadoras reúne 256 novos cursos em federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/universidades-transformadoras-reune-256-novos-cursos-em-federais",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-10",
+          "source": "MEC",
+          "title": "Enade 2025: Proporção de concluintes com nota acima de 60 pontos no ensino presencial foi o dobro da registrada na EaD",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/enade-2025-proporcao-de-concluintes-com-nota-acima-de-60-pontos-no-ensino-presencial-foi-o-dobro-da-registrada-na-ead",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-10",
+          "source": "INEP",
+          "title": "Enade 2025: Proporção de concluintes com nota acima de 60 pontos no ensino presencial foi o dobro da registrada na EaD",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/enade-2025-proporcao-de-concluintes-com-nota-acima-de-60-pontos-no-ensino-presencial-foi-o-dobro-da-registrada-na-ead",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-09",
+          "source": "INEP",
+          "title": "AVISO DE PAUTA: Inep realiza live sobre os resultados do Enade e do Conceito Enade dos cursos de bacharelado e superiores de tecnologia 2025",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/aviso-de-pauta-inep-realiza-live-sobre-os-resultados-do-enade-e-do-conceito-enade-dos-cursos-de-bacharelado-e-superiores-de-tecnologia-2025",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
         {
           "date": "2026-12-08",
           "source": "MEC",
@@ -96,7 +205,8 @@
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/pe-de-meia-licenciaturas-cresce-40-matriculas-de-estudantes-de-alto-desempenho/",
           "summary": "Dados sobre o programa Pé-de-Meia Licenciaturas e o perfil dos ingressantes."
         }
-      ]
+      ],
+      "status": "MEC: html; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -113,15 +223,44 @@
           "title": "Informativo 913: jurisprudência e regularidade fiscal na partilha",
           "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&aplicacao=informativo&b=INFJ&i=1&l=25&livre=%22REsp%22&p=true&t=",
           "summary": "Consulta à edição de 9 de dezembro, que aborda comprovação de regularidade fiscal no arrolamento sumário."
+        },
+        {
+          "date": "2026-11-27",
+          "source": "STJ",
+          "title": "Conheça as sugestões sobre funcionamento do cartão de crédito consignado apresentadas em audiência pública",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Conheca-as-sugestoe-sobre-funcionamento-do-cartao-de-credito-consignado-apresentadas-em-audiencia-publicas.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-27",
+          "source": "STJ",
+          "title": "Acompanhe a transmissão da audiência pública sobre cartão de crédito consignado promovida nesta sexta-feira (27)",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-Acompanhe-a-transmissao-da-audiencia-publica-sobre-cartao-de-credito-consignado-promovida-nesta-sexta-feira--27-.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-27",
+          "source": "STJ",
+          "title": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-26",
+          "source": "STJ",
+          "title": "Cobrança de IPTU em imóvel com alienação fiduciária é tema do Rádio Decidendi",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Cobranca-de-IPTU-em-imovel-com-alienacao-fiduciaria-e-tema-do-Radio-Decidendi.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
         }
-      ]
+      ],
+      "status": "STJ: rss"
     },
     {
       "area": "Direito de Família",
       "sources": [
         [
           "STJ",
-          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias?sec=1736134124"
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias"
         ]
       ],
       "items": [
@@ -131,8 +270,23 @@
           "title": "STJ Notícias aborda efeitos da decisão do STF sobre separação obrigatória de bens após os 70 anos",
           "url": "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias?sec=1736134124",
           "summary": "Referência ao noticiário de 1º de dezembro; link para o índice oficial."
+        },
+        {
+          "date": "2026-11-19",
+          "source": "STJ",
+          "title": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Terceira-Turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-13",
+          "source": "STJ",
+          "title": "Podcast STJ No Seu Dia aborda pensão alimentícia em casos de desemprego ou trabalho informal",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-Podcast-STJ-No-Seu-Dia-aborda-pensao-alimenticia-em-casos-de-desemprego-ou-trabalho-informal.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
         }
-      ]
+      ],
+      "status": "STJ: rss"
     },
     {
       "area": "Direito do Trabalho",
@@ -142,7 +296,8 @@
           "https://www.tst.jus.br/noticias"
         ]
       ],
-      "items": []
+      "items": [],
+      "status": "TST: sem itens datados"
     },
     {
       "area": "Direito Educacional",
@@ -154,9 +309,50 @@
         [
           "INEP",
           "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias"
+        ],
+        [
+          "STJ",
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias"
         ]
       ],
-      "items": []
+      "items": [
+        {
+          "date": "2026-12-11",
+          "source": "MEC",
+          "title": "Universidades Transformadoras reúne 256 novos cursos em federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/universidades-transformadoras-reune-256-novos-cursos-em-federais",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-10",
+          "source": "MEC",
+          "title": "MEC lança Programa Escolas Interculturais e de Fronteira",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-lanca-programa-escolas-interculturais-e-de-fronteira",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-10",
+          "source": "MEC",
+          "title": "Enade 2025: Proporção de concluintes com nota acima de 60 pontos no ensino presencial foi o dobro da registrada na EaD",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/enade-2025-proporcao-de-concluintes-com-nota-acima-de-60-pontos-no-ensino-presencial-foi-o-dobro-da-registrada-na-ead",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-10",
+          "source": "MEC",
+          "title": "MEC realiza Seminário Nacional de Educação Popular em Angicos (RN)",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-realiza-seminario-nacional-de-educacao-popular-em-angicos-rn",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-10",
+          "source": "MEC",
+          "title": "MEC lança cadernos e reforça promoção de direitos humanos nas escolas",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-lanca-cadernos-e-reforca-promocao-de-direitos-humanos-nas-escolas",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        }
+      ],
+      "status": "MEC: html; INEP: html; STJ: rss"
     },
     {
       "area": "Direito Penal",
@@ -173,8 +369,37 @@
           "title": "Recurso adesivo da defesa no processo penal",
           "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022753",
           "summary": "Informativo 912 aborda o cabimento da apelação adesiva e o recurso contra a recusa de recebimento."
+        },
+        {
+          "date": "2026-11-30",
+          "source": "STJ",
+          "title": "Encontro Nacional do Poder Judiciário reúne tribunais em Fortaleza para definir prioridades até 2032",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Encontro-Nacional-do-Poder-Judiciario-reune-tribunais-em-Fortaleza-para-definir-prioridades-ate-2032.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-30",
+          "source": "STJ",
+          "title": "Regime da relevância: Corte Especial decidirá se impenhorabilidade de 40 salários mínimos abrange pessoas jurídicas",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-24",
+          "source": "STJ",
+          "title": "Presidente do STJ e do CJF lamenta partida do jurista Fábio Konder Comparato",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-Presidente-do-STJ-e-do-CJF-lamenta-partida-do-jurista-Fabio-Konder-Comparato.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-11-24",
+          "source": "STJ",
+          "title": "Ministro Ribeiro Dantas lança livro sobre a prova no processo penal nesta terça (24)",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23112026-Ministro-Ribeiro-Dantas-lanca-livro-sobre-a-prova-no-processo-penal-nesta-terca--24-.aspx",
+          "summary": "Título da fonte oficial. Consulte o documento original."
         }
-      ]
+      ],
+      "status": "STJ: rss"
     },
     {
       "area": "Direito Penal Militar",
@@ -182,9 +407,14 @@
         [
           "STM",
           "https://www.stm.jus.br/"
+        ],
+        [
+          "STJ",
+          "https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias"
         ]
       ],
-      "items": []
+      "items": [],
+      "status": "STM: sem itens datados; STJ: rss"
     }
   ]
 }
