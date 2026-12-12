@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "checked_at": "2026-12-11T09:46:24-03:00",
+  "updated": "2026-12-12",
+  "checked_at": "2026-12-12T08:51:58-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -49,7 +49,7 @@
           "summary": "Expansão de infraestrutura em regiões rurais e remotas."
         }
       ],
-      "status": "Anatel: indisponível; Ministério das Comunicações: sem itens datados"
+      "status": "Anatel: sem itens datados; Ministério das Comunicações: sem itens datados"
     },
     {
       "area": "Tecnologia e indústria",
@@ -69,6 +69,20 @@
       ],
       "items": [
         {
+          "date": "2026-12-11",
+          "source": "CADE",
+          "title": "Cade instaura processo administrativo contra a Meta por restrições à oferta de serviços de inteligência artificial no WhatsApp",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-11",
+          "source": "CADE",
+          "title": "Representantes do Cade levam experiência concorrencial brasileira à OCDE",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/representantes-do-cade-levam-experiencia-concorrencial-brasileira-a-ocde",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-09",
           "source": "CADE",
           "title": "Conselheira Camila Pires Alves é eleita integrante do Bureau do Comitê de Concorrência da OCDE",
@@ -87,20 +101,6 @@
           "source": "CADE",
           "title": "Dia Mundial da Concorrência: a força dos mercados competitivos",
           "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/dia-mundial-da-concorrencia-a-forca-dos-mercados-competitivos",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-03",
-          "source": "CADE",
-          "title": "Câmara aprova projeto de lei sobre mercados digitais",
-          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia/",
-          "summary": "O projeto amplia a atuação concorrencial prevista para mercados digitais; aprovação na Câmara não equivale à entrada em vigor."
-        },
-        {
-          "date": "2026-12-03",
-          "source": "CADE",
-          "title": "Aprovação do PL de mercados digitais amplia atuação do Cade na defesa da concorrência",
-          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/aprovacao-do-pl-de-mercados-digitais-amplia-atuacao-do-cade-na-defesa-da-concorrencia",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
@@ -178,6 +178,13 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
+          "date": "2026-12-11",
+          "source": "MEC",
+          "title": "Pós-graduação e quem faz ciência no Brasil são temas do PodMEC",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/pos-graduacao-e-quem-faz-ciencia-no-brasil-sao-temas-do-podmec",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-10",
           "source": "MEC",
           "title": "Enade 2025: Proporção de concluintes com nota acima de 60 pontos no ensino presencial foi o dobro da registrada na EaD",
@@ -197,13 +204,6 @@
           "title": "AVISO DE PAUTA: Inep realiza live sobre os resultados do Enade e do Conceito Enade dos cursos de bacharelado e superiores de tecnologia 2025",
           "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/aviso-de-pauta-inep-realiza-live-sobre-os-resultados-do-enade-e-do-conceito-enade-dos-cursos-de-bacharelado-e-superiores-de-tecnologia-2025",
           "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-08",
-          "source": "MEC",
-          "title": "Estudo avalia mudanças no ingresso em cursos de licenciatura",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/pe-de-meia-licenciaturas-cresce-40-matriculas-de-estudantes-de-alto-desempenho/",
-          "summary": "Dados sobre o programa Pé-de-Meia Licenciaturas e o perfil dos ingressantes."
         }
       ],
       "status": "MEC: html; INEP: html"
@@ -324,31 +324,31 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "source": "MEC",
-          "title": "MEC lança Programa Escolas Interculturais e de Fronteira",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-lanca-programa-escolas-interculturais-e-de-fronteira",
+          "title": "Dia do Plano Nacional de Educação marca primeiro ano do novo ciclo",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/dia-do-plano-nacional-de-educacao-marca-primeiro-ano-do-novo-ciclo",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "source": "MEC",
-          "title": "Enade 2025: Proporção de concluintes com nota acima de 60 pontos no ensino presencial foi o dobro da registrada na EaD",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/enade-2025-proporcao-de-concluintes-com-nota-acima-de-60-pontos-no-ensino-presencial-foi-o-dobro-da-registrada-na-ead",
+          "title": "Metade dos pós-graduandos é da primeira geração da família com diploma",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/metade-dos-pos-graduandos-e-da-primeira-geracao-da-familia-com-diploma",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "source": "MEC",
-          "title": "MEC realiza Seminário Nacional de Educação Popular em Angicos (RN)",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-realiza-seminario-nacional-de-educacao-popular-em-angicos-rn",
+          "title": "Websérie Pergunta de Mãe defende a escola em tempo integral",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-pergunta-de-mae-defende-a-escola-em-tempo-integral",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "source": "MEC",
-          "title": "MEC lança cadernos e reforça promoção de direitos humanos nas escolas",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-lanca-cadernos-e-reforca-promocao-de-direitos-humanos-nas-escolas",
+          "title": "Inscrições para seleção 2027 da Ilum Escola de Ciência terminam em 15/12",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/inscricoes-para-selecao-2027-da-ilum-escola-de-ciencia-terminam-em-15-12",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
