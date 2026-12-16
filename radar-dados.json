@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-16",
-  "checked_at": "2026-12-16T01:44:58-03:00",
+  "checked_at": "2026-12-16T16:55:28-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -69,6 +69,20 @@
       ],
       "items": [
         {
+          "date": "2026-12-16",
+          "source": "CADE",
+          "title": "Revista de Defesa da Concorrência ganha segunda edição de 2026",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/revista-de-defesa-da-concorrencia-ganha-segunda-edicao-de-2026",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-16",
+          "source": "CADE",
+          "title": "Cade lança guia sobre riscos concorrenciais relacionados a tabelas de preços",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-lanca-guia-sobre-riscos-concorrenciais-relacionados-a-tabelas-de-precos",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-15",
           "source": "CADE",
           "title": "Em encontro sobre concorrência em Portugal, Cade apresenta panorama da atuação da autarquia",
@@ -87,20 +101,6 @@
           "source": "CADE",
           "title": "Representantes do Cade levam experiência concorrencial brasileira à OCDE",
           "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/representantes-do-cade-levam-experiencia-concorrencial-brasileira-a-ocde",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-09",
-          "source": "CADE",
-          "title": "Conselheira Camila Pires Alves é eleita integrante do Bureau do Comitê de Concorrência da OCDE",
-          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/conselheira-camila-pires-alves-e-eleita-integrante-do-bureau-do-comite-de-concorrencia-da-ocde",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-09",
-          "source": "CADE",
-          "title": "Cade e autoridade da concorrência do Quênia assinam Memorando de Entendimento",
-          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-e-autoridade-da-concorrencia-do-quenia-assinam-memorando-de-entendimento",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
