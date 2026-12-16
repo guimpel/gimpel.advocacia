@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "checked_at": "2026-12-15T04:40:15-03:00",
+  "updated": "2026-12-16",
+  "checked_at": "2026-12-16T01:44:58-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -69,6 +69,13 @@
       ],
       "items": [
         {
+          "date": "2026-12-15",
+          "source": "CADE",
+          "title": "Em encontro sobre concorrência em Portugal, Cade apresenta panorama da atuação da autarquia",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/em-encontro-sobre-concorrencia-em-portugal-cade-apresenta-panorama-da-atuacao-da-autarquia",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-11",
           "source": "CADE",
           "title": "Cade instaura processo administrativo contra a Meta por restrições à oferta de serviços de inteligência artificial no WhatsApp",
@@ -94,13 +101,6 @@
           "source": "CADE",
           "title": "Cade e autoridade da concorrência do Quênia assinam Memorando de Entendimento",
           "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-e-autoridade-da-concorrencia-do-quenia-assinam-memorando-de-entendimento",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-04",
-          "source": "CADE",
-          "title": "Dia Mundial da Concorrência: a força dos mercados competitivos",
-          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/dia-mundial-da-concorrencia-a-forca-dos-mercados-competitivos",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
@@ -317,6 +317,13 @@
       ],
       "items": [
         {
+          "date": "2026-12-15",
+          "source": "INEP",
+          "title": "Inep, UFRJ e Ceert discutem ações de pesquisa sobre relações étnico-raciais na educação",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/institucional/inep-ufrj-e-ceert-discutem-acoes-de-pesquisa-sobre-relacoes-etnico-raciais-na-educacao",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-11",
           "source": "MEC",
           "title": "Universidades Transformadoras reúne 256 novos cursos em federais",
@@ -342,13 +349,6 @@
           "source": "MEC",
           "title": "Websérie Pergunta de Mãe defende a escola em tempo integral",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-pergunta-de-mae-defende-a-escola-em-tempo-integral",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-11",
-          "source": "MEC",
-          "title": "Inscrições para seleção 2027 da Ilum Escola de Ciência terminam em 15/12",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/inscricoes-para-selecao-2027-da-ilum-escola-de-ciencia-terminam-em-15-12",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
