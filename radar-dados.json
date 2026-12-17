@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "checked_at": "2026-12-16T23:24:50-03:00",
+  "updated": "2026-12-17",
+  "checked_at": "2026-12-17T13:33:48-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -171,42 +171,42 @@
       ],
       "items": [
         {
+          "date": "2026-12-17",
+          "source": "INEP",
+          "title": "Inep divulga cronograma do Censo da Educação Superior 2026",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/inep-divulga-cronograma-do-censo-da-educacao-superior-2026",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-17",
+          "source": "INEP",
+          "title": "Universidades federais lideram em medicina com conceito 4 ou 5",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/universidades-federais-lideram-em-medicina-com-conceito-4-ou-5",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-17",
+          "source": "INEP",
+          "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-16",
+          "source": "MEC",
+          "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-11",
           "source": "MEC",
           "title": "Universidades Transformadoras reúne 256 novos cursos em federais",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/universidades-transformadoras-reune-256-novos-cursos-em-federais",
           "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-11",
-          "source": "MEC",
-          "title": "Pós-graduação e quem faz ciência no Brasil são temas do PodMEC",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/pos-graduacao-e-quem-faz-ciencia-no-brasil-sao-temas-do-podmec",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-10",
-          "source": "MEC",
-          "title": "Enade 2025: Proporção de concluintes com nota acima de 60 pontos no ensino presencial foi o dobro da registrada na EaD",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/enade-2025-proporcao-de-concluintes-com-nota-acima-de-60-pontos-no-ensino-presencial-foi-o-dobro-da-registrada-na-ead",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-10",
-          "source": "INEP",
-          "title": "Enade 2025: Proporção de concluintes com nota acima de 60 pontos no ensino presencial foi o dobro da registrada na EaD",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/enade-2025-proporcao-de-concluintes-com-nota-acima-de-60-pontos-no-ensino-presencial-foi-o-dobro-da-registrada-na-ead",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-09",
-          "source": "INEP",
-          "title": "AVISO DE PAUTA: Inep realiza live sobre os resultados do Enade e do Conceito Enade dos cursos de bacharelado e superiores de tecnologia 2025",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/aviso-de-pauta-inep-realiza-live-sobre-os-resultados-do-enade-e-do-conceito-enade-dos-cursos-de-bacharelado-e-superiores-de-tecnologia-2025",
-          "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html"
+      "status": "MEC: html; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -317,42 +317,42 @@
       ],
       "items": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-17",
           "source": "INEP",
-          "title": "Inep, UFRJ e Ceert discutem ações de pesquisa sobre relações étnico-raciais na educação",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/institucional/inep-ufrj-e-ceert-discutem-acoes-de-pesquisa-sobre-relacoes-etnico-raciais-na-educacao",
+          "title": "Inep divulga cronograma do Censo da Educação Superior 2026",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/inep-divulga-cronograma-do-censo-da-educacao-superior-2026",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-11",
-          "source": "MEC",
-          "title": "Universidades Transformadoras reúne 256 novos cursos em federais",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/universidades-transformadoras-reune-256-novos-cursos-em-federais",
+          "date": "2026-12-17",
+          "source": "INEP",
+          "title": "Universidades federais lideram em medicina com conceito 4 ou 5",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/universidades-federais-lideram-em-medicina-com-conceito-4-ou-5",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "source": "MEC",
-          "title": "Dia do Plano Nacional de Educação marca primeiro ano do novo ciclo",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/dia-do-plano-nacional-de-educacao-marca-primeiro-ano-do-novo-ciclo",
+          "title": "Clique Escola passa a ter versão web e amplia acesso a informações",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/clique-escola-passa-a-ter-versao-web-e-amplia-acesso-a-informacoes",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "source": "MEC",
-          "title": "Metade dos pós-graduandos é da primeira geração da família com diploma",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/metade-dos-pos-graduandos-e-da-primeira-geracao-da-familia-com-diploma",
+          "title": "MEC lança curso sobre práticas de ensino para equidade na educação básica",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-lanca-curso-sobre-praticas-de-ensino-para-equidade-na-educacao-basica",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "source": "MEC",
-          "title": "Websérie Pergunta de Mãe defende a escola em tempo integral",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-pergunta-de-mae-defende-a-escola-em-tempo-integral",
+          "title": "Programa de Educação Tutorial abre votação para escolha do colegiados",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/programa-de-educacao-tutorial-abre-votacao-para-escolha-do-colegiados",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html; STJ: rss"
+      "status": "MEC: html; INEP: html; STJ: rss"
     },
     {
       "area": "Direito Penal",
