@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-17",
-  "checked_at": "2026-12-17T13:33:48-03:00",
+  "checked_at": "2026-12-17T22:29:22-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -192,17 +192,17 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
+          "date": "2026-12-17",
+          "source": "MEC",
+          "title": "MEC institui programa para fortalecer educação étnico-racial nas universidades federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-institui-programa-para-fortalecer-educacao-etnico-racial-nas-universidades-federais",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-16",
           "source": "MEC",
           "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-11",
-          "source": "MEC",
-          "title": "Universidades Transformadoras reúne 256 novos cursos em federais",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/universidades-transformadoras-reune-256-novos-cursos-em-federais",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
@@ -331,24 +331,24 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "source": "MEC",
-          "title": "Clique Escola passa a ter versão web e amplia acesso a informações",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/clique-escola-passa-a-ter-versao-web-e-amplia-acesso-a-informacoes",
+          "title": "Brasil alcança maior patamar histórico de matrículas em tempo integral",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/brasil-alcanca-maior-patamar-historico-de-matriculas-em-tempo-integral",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "source": "MEC",
-          "title": "MEC lança curso sobre práticas de ensino para equidade na educação básica",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-lanca-curso-sobre-praticas-de-ensino-para-equidade-na-educacao-basica",
+          "title": "MEC institui programa para fortalecer educação étnico-racial nas universidades federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-institui-programa-para-fortalecer-educacao-etnico-racial-nas-universidades-federais",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "source": "MEC",
-          "title": "Programa de Educação Tutorial abre votação para escolha do colegiados",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/programa-de-educacao-tutorial-abre-votacao-para-escolha-do-colegiados",
+          "title": "Seminário em Angicos (RN) debate Educação Popular como política de Estado",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/seminario-em-angicos-rn-debate-educacao-popular-como-politica-de-estado",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
