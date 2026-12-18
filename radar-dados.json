@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "checked_at": "2026-12-17T22:29:22-03:00",
+  "updated": "2026-12-18",
+  "checked_at": "2026-12-18T13:15:22-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -171,6 +171,13 @@
       ],
       "items": [
         {
+          "date": "2026-12-18",
+          "source": "MEC",
+          "title": "Sisu 2027: inscrições serão abertas de 19 a 23 de janeiro",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/sisu-2027-inscricoes-serao-abertas-de-19-a-23-de-janeiro",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-17",
           "source": "INEP",
           "title": "Inep divulga cronograma do Censo da Educação Superior 2026",
@@ -196,13 +203,6 @@
           "source": "MEC",
           "title": "MEC institui programa para fortalecer educação étnico-racial nas universidades federais",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-institui-programa-para-fortalecer-educacao-etnico-racial-nas-universidades-federais",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-16",
-          "source": "MEC",
-          "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
@@ -317,6 +317,13 @@
       ],
       "items": [
         {
+          "date": "2026-12-18",
+          "source": "MEC",
+          "title": "Seminário nacional avalia três anos do Escola das Adolescências",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/seminario-nacional-avalia-tres-anos-do-escola-das-adolescencias",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-17",
           "source": "INEP",
           "title": "Inep divulga cronograma do Censo da Educação Superior 2026",
@@ -342,13 +349,6 @@
           "source": "MEC",
           "title": "MEC institui programa para fortalecer educação étnico-racial nas universidades federais",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-institui-programa-para-fortalecer-educacao-etnico-racial-nas-universidades-federais",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-17",
-          "source": "MEC",
-          "title": "Seminário em Angicos (RN) debate Educação Popular como política de Estado",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/seminario-em-angicos-rn-debate-educacao-popular-como-politica-de-estado",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
