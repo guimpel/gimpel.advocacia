@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "checked_at": "2026-12-21T16:49:17-03:00",
+  "updated": "2026-12-22",
+  "checked_at": "2026-12-22T00:20:14-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -178,6 +178,13 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
+          "date": "2026-12-21",
+          "source": "MEC",
+          "title": "Esporte fortalece formação e permanência de estudantes nas universidades e institutos federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/esporte-fortalece-formacao-e-permanencia-de-estudantes-nas-universidades-e-institutos-federais",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-18",
           "source": "MEC",
           "title": "Sisu 2027: inscrições serão abertas de 19 a 23 de janeiro",
@@ -196,13 +203,6 @@
           "source": "INEP",
           "title": "Universidades federais lideram em medicina com conceito 4 ou 5",
           "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/universidades-federais-lideram-em-medicina-com-conceito-4-ou-5",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-17",
-          "source": "INEP",
-          "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
@@ -331,24 +331,24 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
+          "date": "2026-12-21",
+          "source": "MEC",
+          "title": "Conhecendo o MEC aborda Mulheres Mil, Partiu IF e Ensino Médio Mais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/conhecendo-o-mec-aborda-mulheres-mil-partiu-if-e-ensino-medio-mais",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-21",
+          "source": "MEC",
+          "title": "Esporte fortalece formação e permanência de estudantes nas universidades e institutos federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/esporte-fortalece-formacao-e-permanencia-de-estudantes-nas-universidades-e-institutos-federais",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-18",
           "source": "MEC",
           "title": "Seminário nacional avalia três anos do Escola das Adolescências",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/seminario-nacional-avalia-tres-anos-do-escola-das-adolescencias",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-18",
-          "source": "MEC",
-          "title": "LDB completa 30 anos como base da educação brasileira",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/ldb-completa-30-anos-como-base-da-educacao-brasileira",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-18",
-          "source": "MEC",
-          "title": "MEC entrega Medalha Paulo Freire a 20 redes municipais de ensino",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-entrega-medalha-paulo-freire-a-20-redes-municipais-de-ensino",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
