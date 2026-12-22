@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "checked_at": "2026-12-22T00:20:14-03:00",
+  "checked_at": "2026-12-22T14:33:33-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -104,7 +104,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "CADE: html; ANPD: sem itens datados; STJ: rss"
+      "status": "CADE: html; ANPD: sem itens datados; STJ: sem itens datados"
     },
     {
       "area": "Seguros e sinistros",
@@ -155,7 +155,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "SUSEP: sem itens datados; STJ: rss"
+      "status": "SUSEP: sem itens datados; STJ: sem itens datados"
     },
     {
       "area": "Educação superior",
@@ -206,7 +206,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html"
+      "status": "MEC: indisponível; INEP: indisponível"
     },
     {
       "area": "Direito Civil",
@@ -253,7 +253,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: rss"
+      "status": "STJ: sem itens datados"
     },
     {
       "area": "Direito de Família",
@@ -286,7 +286,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: rss"
+      "status": "STJ: sem itens datados"
     },
     {
       "area": "Direito do Trabalho",
@@ -352,7 +352,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html; STJ: rss"
+      "status": "MEC: indisponível; INEP: indisponível; STJ: sem itens datados"
     },
     {
       "area": "Direito Penal",
@@ -399,7 +399,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: rss"
+      "status": "STJ: sem itens datados"
     },
     {
       "area": "Direito Penal Militar",
@@ -414,7 +414,7 @@
         ]
       ],
       "items": [],
-      "status": "STM: sem itens datados; STJ: rss"
+      "status": "STM: sem itens datados; STJ: sem itens datados"
     }
   ]
 }
