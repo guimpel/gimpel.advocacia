@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24",
-  "checked_at": "2026-12-24T14:16:22-03:00",
+  "checked_at": "2026-12-24T23:34:45-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -414,7 +414,7 @@
         ]
       ],
       "items": [],
-      "status": "STM: indisponível; STJ: rss"
+      "status": "STM: sem itens datados; STJ: rss"
     }
   ]
 }
