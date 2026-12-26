@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-25",
-  "checked_at": "2026-12-25T14:14:04-03:00",
+  "checked_at": "2026-12-25T23:20:25-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -171,6 +171,13 @@
       ],
       "items": [
         {
+          "date": "2026-12-24",
+          "source": "MEC",
+          "title": "Da bolsa do Prouni à direção de um campus do IFMG",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/da-bolsa-do-prouni-a-direcao-de-um-campus-do-ifmg",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-21",
           "source": "INEP",
           "title": "Enade 2027: inscrições para seleção de elaboradores e revisores de itens seguem até dia 29 de janeiro",
@@ -197,16 +204,9 @@
           "title": "Inep divulga cronograma do Censo da Educação Superior 2026",
           "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/inep-divulga-cronograma-do-censo-da-educacao-superior-2026",
           "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-17",
-          "source": "INEP",
-          "title": "Universidades federais lideram em medicina com conceito 4 ou 5",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/universidades-federais-lideram-em-medicina-com-conceito-4-ou-5",
-          "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html"
+      "status": "MEC: html; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -324,35 +324,35 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "source": "MEC",
-          "title": "O aluno que voltou como mestre à instituição que estudou",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/o-aluno-que-voltou-como-mestre-a-instituicao-que-estudou",
+          "title": "Websérie Pergunta de Mãe defende a Escola em tempo integral",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-pergunta-de-mae-defende-a-escola-em-tempo-integral",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "source": "MEC",
-          "title": "MEC debate participação social na construção de políticas educacionais",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-debate-participacao-social-na-construcao-de-politicas-educacionais",
+          "title": "Educação popular: equidade e financiamento em debate",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/educacao-popular-equidade-e-financiamento-em-debate",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "source": "MEC",
-          "title": "Websérie do MEC mostra importância da educação integral para famílias",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-do-mec-mostra-importancia-da-educacao-integral-para-familias",
+          "title": "MEC publica resultados finais do Censo Escolar 2026 para repasses do Fundeb",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-publica-resultados-finais-do-censo-escolar-2026-para-repasses-do-fundeb",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "source": "MEC",
-          "title": "MEC apresenta avanços e investimentos históricos na educação profissional e tecnológica",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-apresenta-avancos-e-investimentos-historicos-na-educacao-profissional-e-tecnologica",
+          "title": "Do Neném ao Enem: os avanços que marcam a jornada dos estudantes brasileiros",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/do-nenem-ao-enem-os-avancos-que-marcam-a-jornada-dos-estudantes-brasileiros",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html; STJ: rss"
+      "status": "MEC: html; INEP: html; STJ: rss"
     },
     {
       "area": "Direito Penal",
