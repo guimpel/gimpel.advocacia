@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "checked_at": "2026-12-27T23:08:55-03:00",
+  "updated": "2026-12-28",
+  "checked_at": "2026-12-28T17:49:28-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -146,13 +146,6 @@
           "title": "STJ realiza, nesta quarta-feira (25), audiência pública sobre cessão de precatórios previdenciários",
           "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24112026-STJ-realiza--nesta-quarta-feira--25---audiencia-publica-sobre-cessao-de-precatorios-previdenciarios.aspx",
           "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-11-12",
-          "source": "STJ",
-          "title": "STJ lança Programa Confiança Digital para unir segurança da informação e governança de tecnologia",
-          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-STJ-lanca-Programa-Confianca-Digital-para-unir-seguranca-da-informacao-e-governanca-de-tecnologia.aspx",
-          "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
       "status": "SUSEP: sem itens datados; STJ: rss"
@@ -206,7 +199,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html"
+      "status": "MEC: html; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -317,6 +310,13 @@
       ],
       "items": [
         {
+          "date": "2026-12-28",
+          "source": "MEC",
+          "title": "Brasil alcança 80% das escolas públicas com conectividade adequada",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-23",
           "source": "INEP",
           "title": "MEC publica resultados finais do Censo Escolar 2026 para repasses do Fundeb e Inep disponibiliza os dados em formato de painel",
@@ -343,16 +343,9 @@
           "title": "MEC publica resultados finais do Censo Escolar 2026 para repasses do Fundeb",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-publica-resultados-finais-do-censo-escolar-2026-para-repasses-do-fundeb",
           "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-23",
-          "source": "MEC",
-          "title": "Do Neném ao Enem: os avanços que marcam a jornada dos estudantes brasileiros",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/do-nenem-ao-enem-os-avancos-que-marcam-a-jornada-dos-estudantes-brasileiros",
-          "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html; STJ: rss"
+      "status": "MEC: html; INEP: html; STJ: rss"
     },
     {
       "area": "Direito Penal",
