@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-29",
-  "checked_at": "2026-12-29T01:13:15-03:00",
+  "checked_at": "2026-12-29T14:59:37-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -49,7 +49,7 @@
           "summary": "Expansão de infraestrutura em regiões rurais e remotas."
         }
       ],
-      "status": "Anatel: sem itens datados; Ministério das Comunicações: sem itens datados"
+      "status": "Anatel: indisponível; Ministério das Comunicações: sem itens datados"
     },
     {
       "area": "Tecnologia e indústria",
@@ -164,6 +164,13 @@
       ],
       "items": [
         {
+          "date": "2026-12-28",
+          "source": "MEC",
+          "title": "Recorde de 10 milhões de estudantes marca avanço da educação superior",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/recorde-de-10-milhoes-de-estudantes-marca-avanco-da-educacao-superior",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-24",
           "source": "MEC",
           "title": "Da bolsa do Prouni à direção de um campus do IFMG",
@@ -190,16 +197,9 @@
           "title": "Sisu 2027: inscrições serão abertas de 19 a 23 de janeiro",
           "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/sisu-2027-inscricoes-serao-abertas-de-19-a-23-de-janeiro",
           "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-17",
-          "source": "INEP",
-          "title": "Inep divulga cronograma do Censo da Educação Superior 2026",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-da-educacao-superior/inep-divulga-cronograma-do-censo-da-educacao-superior-2026",
-          "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html"
+      "status": "MEC: html; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -303,42 +303,42 @@
       ],
       "items": [
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "source": "MEC",
-          "title": "Brasil alcança 80% das escolas públicas com conectividade adequada",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada",
+          "title": "Fundeb tem valores mínimos por aluno atualizados para 2026",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/fundeb-tem-valores-minimos-por-aluno-atualizados-para-2026",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-23",
-          "source": "INEP",
-          "title": "MEC publica resultados finais do Censo Escolar 2026 para repasses do Fundeb e Inep disponibiliza os dados em formato de painel",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/censo-escolar/mec-publica-resultados-finais-do-censo-escolar-2026-para-repasses-do-fundeb-e-inep-disponibiliza-os-dados-em-formato-de-painel",
+          "date": "2026-12-29",
+          "source": "MEC",
+          "title": "MEC fortalece Rede Nacional do Pé-de-Meia no combate à evasão escolar",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-fortalece-rede-nacional-do-pe-de-meia-no-combate-a-evasao-escolar",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-29",
           "source": "MEC",
-          "title": "Websérie Pergunta de Mãe defende a Escola em tempo integral",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-pergunta-de-mae-defende-a-escola-em-tempo-integral",
+          "title": "Websérie do MEC orienta famílias sobre Escola em Tempo Integral",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-do-mec-orienta-familias-sobre-escola-em-tempo-integral",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-29",
           "source": "MEC",
-          "title": "Educação popular: equidade e financiamento em debate",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/educacao-popular-equidade-e-financiamento-em-debate",
+          "title": "Ex-aluno de cursinho popular volta como coordenador pedagógico",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/ex-aluno-de-cursinho-popular-volta-como-coordenador-pedagogico",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-29",
           "source": "MEC",
-          "title": "MEC publica resultados finais do Censo Escolar 2026 para repasses do Fundeb",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-publica-resultados-finais-do-censo-escolar-2026-para-repasses-do-fundeb",
+          "title": "A volta à escola e um conselho: minha filha, vá estudar!",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/a-volta-a-escola-e-um-conselho-minha-filha-va-estudar",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: html; STJ: rss"
+      "status": "MEC: html; INEP: html; STJ: rss"
     },
     {
       "area": "Direito Penal",
