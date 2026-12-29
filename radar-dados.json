@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "checked_at": "2026-12-28T17:49:28-03:00",
+  "updated": "2026-12-29",
+  "checked_at": "2026-12-29T01:13:15-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -199,7 +199,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html"
+      "status": "MEC: indisponível; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -270,13 +270,6 @@
           "title": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
           "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Terceira-Turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
           "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-11-13",
-          "source": "STJ",
-          "title": "Podcast STJ No Seu Dia aborda pensão alimentícia em casos de desemprego ou trabalho informal",
-          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-Podcast-STJ-No-Seu-Dia-aborda-pensao-alimenticia-em-casos-de-desemprego-ou-trabalho-informal.aspx",
-          "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
       "status": "STJ: rss"
@@ -345,7 +338,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html; STJ: rss"
+      "status": "MEC: indisponível; INEP: html; STJ: rss"
     },
     {
       "area": "Direito Penal",
