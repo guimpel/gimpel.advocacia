@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "checked_at": "2026-12-29T23:41:44-03:00",
+  "updated": "2026-12-30",
+  "checked_at": "2026-12-30T18:46:15-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -164,6 +164,20 @@
       ],
       "items": [
         {
+          "date": "2026-12-30",
+          "source": "MEC",
+          "title": "MEC destina 1.279 cargos e funções a universidades federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-destina-1-279-cargos-e-funcoes-a-universidades-federais",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
+          "date": "2026-12-30",
+          "source": "INEP",
+          "title": "Enamed 2027: publicado edital com diretrizes e prazos para instituições de educação superior",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/enamed-2027-publicado-edital-com-diretrizes-e-prazos-para-instituicoes-de-educacao-superior",
+          "summary": "Título da fonte oficial. Consulte o documento original."
+        },
+        {
           "date": "2026-12-28",
           "source": "MEC",
           "title": "Recorde de 10 milhões de estudantes marca avanço da educação superior",
@@ -182,20 +196,6 @@
           "source": "INEP",
           "title": "Enade 2027: inscrições para seleção de elaboradores e revisores de itens seguem até dia 29 de janeiro",
           "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/enade-2027-inscricoes-para-selecao-de-elaboradores-e-revisores-de-itens-seguem-ate-dia-29-de-janeiro",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-21",
-          "source": "MEC",
-          "title": "Esporte fortalece formação e permanência de estudantes nas universidades e institutos federais",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/esporte-fortalece-formacao-e-permanencia-de-estudantes-nas-universidades-e-institutos-federais",
-          "summary": "Título da fonte oficial. Consulte o documento original."
-        },
-        {
-          "date": "2026-12-18",
-          "source": "MEC",
-          "title": "Sisu 2027: inscrições serão abertas de 19 a 23 de janeiro",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/sisu-2027-inscricoes-serao-abertas-de-19-a-23-de-janeiro",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
@@ -303,38 +303,38 @@
       ],
       "items": [
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "source": "MEC",
-          "title": "Fundeb tem valores mínimos por aluno atualizados para 2026",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/fundeb-tem-valores-minimos-por-aluno-atualizados-para-2026",
+          "title": "MEC destina 1.279 cargos e funções a universidades federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-destina-1-279-cargos-e-funcoes-a-universidades-federais",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "source": "MEC",
-          "title": "MEC fortalece Rede Nacional do Pé-de-Meia no combate à evasão escolar",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-fortalece-rede-nacional-do-pe-de-meia-no-combate-a-evasao-escolar",
+          "title": "Livro conta histórias de servidores e estudantes dos institutos federais",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/livro-conta-historias-de-servidores-e-estudantes-dos-institutos-federais",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "source": "MEC",
-          "title": "Websérie do MEC orienta famílias sobre Escola em Tempo Integral",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/webserie-do-mec-orienta-familias-sobre-escola-em-tempo-integral",
+          "title": "Na floresta, curiosidade das crianças vira pesquisa em escola do RS",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/na-floresta-curiosidade-das-criancas-vira-pesquisa-em-escola-do-rs",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "source": "MEC",
-          "title": "Ex-aluno de cursinho popular volta como coordenador pedagógico",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/ex-aluno-de-cursinho-popular-volta-como-coordenador-pedagogico",
+          "title": "Redes de ensino ampliam ações de prevenção à violência e participação estudantil",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/redes-de-ensino-ampliam-acoes-de-prevencao-a-violencia-e-participacao-estudantil",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-29",
-          "source": "MEC",
-          "title": "A volta à escola e um conselho: minha filha, vá estudar!",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/a-volta-a-escola-e-um-conselho-minha-filha-va-estudar",
+          "date": "2026-12-30",
+          "source": "INEP",
+          "title": "Enamed 2027: publicado edital com diretrizes e prazos para instituições de educação superior",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/enamed-2027-publicado-edital-com-diretrizes-e-prazos-para-instituicoes-de-educacao-superior",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
