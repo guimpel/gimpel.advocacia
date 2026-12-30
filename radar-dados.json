@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-29",
-  "checked_at": "2026-12-29T14:59:37-03:00",
+  "checked_at": "2026-12-29T23:41:44-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -49,7 +49,7 @@
           "summary": "Expansão de infraestrutura em regiões rurais e remotas."
         }
       ],
-      "status": "Anatel: indisponível; Ministério das Comunicações: sem itens datados"
+      "status": "Anatel: sem itens datados; Ministério das Comunicações: sem itens datados"
     },
     {
       "area": "Tecnologia e indústria",
