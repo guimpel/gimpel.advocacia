@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "checked_at": "2026-12-30T23:41:34-03:00",
+  "updated": "2026-12-31",
+  "checked_at": "2026-12-31T14:54:25-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -26,7 +26,7 @@
           "summary": "Revisão proposta da metodologia do Módulo 7 do PRODIST."
         }
       ],
-      "status": "ANEEL: sem itens datados"
+      "status": "ANEEL: indisponível"
     },
     {
       "area": "Telecomunicações",
@@ -49,7 +49,7 @@
           "summary": "Expansão de infraestrutura em regiões rurais e remotas."
         }
       ],
-      "status": "Anatel: sem itens datados; Ministério das Comunicações: sem itens datados"
+      "status": "Anatel: indisponível; Ministério das Comunicações: indisponível"
     },
     {
       "area": "Tecnologia e indústria",
@@ -104,7 +104,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "CADE: html; ANPD: sem itens datados; STJ: sem itens datados"
+      "status": "CADE: indisponível; ANPD: indisponível; STJ: indisponível"
     },
     {
       "area": "Seguros e sinistros",
@@ -148,7 +148,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "SUSEP: sem itens datados; STJ: sem itens datados"
+      "status": "SUSEP: indisponível; STJ: indisponível"
     },
     {
       "area": "Educação superior",
@@ -199,7 +199,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html"
+      "status": "MEC: indisponível; INEP: indisponível"
     },
     {
       "area": "Direito Civil",
@@ -246,7 +246,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: sem itens datados"
+      "status": "STJ: indisponível"
     },
     {
       "area": "Direito de Família",
@@ -272,7 +272,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: sem itens datados"
+      "status": "STJ: indisponível"
     },
     {
       "area": "Direito do Trabalho",
@@ -338,7 +338,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html; STJ: sem itens datados"
+      "status": "MEC: indisponível; INEP: indisponível; STJ: indisponível"
     },
     {
       "area": "Direito Penal",
@@ -385,7 +385,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: sem itens datados"
+      "status": "STJ: indisponível"
     },
     {
       "area": "Direito Penal Militar",
@@ -400,7 +400,7 @@
         ]
       ],
       "items": [],
-      "status": "STM: sem itens datados; STJ: sem itens datados"
+      "status": "STM: indisponível; STJ: indisponível"
     }
   ]
 }
