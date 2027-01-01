@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "checked_at": "2026-12-31T14:54:25-03:00",
+  "checked_at": "2026-12-31T23:44:09-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -26,7 +26,7 @@
           "summary": "Revisão proposta da metodologia do Módulo 7 do PRODIST."
         }
       ],
-      "status": "ANEEL: indisponível"
+      "status": "ANEEL: sem itens datados"
     },
     {
       "area": "Telecomunicações",
@@ -49,7 +49,7 @@
           "summary": "Expansão de infraestrutura em regiões rurais e remotas."
         }
       ],
-      "status": "Anatel: indisponível; Ministério das Comunicações: indisponível"
+      "status": "Anatel: sem itens datados; Ministério das Comunicações: sem itens datados"
     },
     {
       "area": "Tecnologia e indústria",
@@ -104,7 +104,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "CADE: indisponível; ANPD: indisponível; STJ: indisponível"
+      "status": "CADE: html; ANPD: sem itens datados; STJ: sem itens datados"
     },
     {
       "area": "Seguros e sinistros",
@@ -148,7 +148,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "SUSEP: indisponível; STJ: indisponível"
+      "status": "SUSEP: sem itens datados; STJ: sem itens datados"
     },
     {
       "area": "Educação superior",
@@ -199,7 +199,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: indisponível"
+      "status": "MEC: html; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -246,7 +246,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: indisponível"
+      "status": "STJ: sem itens datados"
     },
     {
       "area": "Direito de Família",
@@ -272,7 +272,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: indisponível"
+      "status": "STJ: sem itens datados"
     },
     {
       "area": "Direito do Trabalho",
@@ -303,42 +303,42 @@
       ],
       "items": [
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "source": "MEC",
-          "title": "MEC destina 1.279 cargos e funções a universidades federais",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-destina-1-279-cargos-e-funcoes-a-universidades-federais",
+          "title": "MEC institui Fala Estudante para ouvir alunos de escolas públicas",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-institui-fala-estudante-para-ouvir-alunos-de-escolas-publicas",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "source": "MEC",
-          "title": "Livro conta histórias de servidores e estudantes dos institutos federais",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/livro-conta-historias-de-servidores-e-estudantes-dos-institutos-federais",
+          "title": "Tocantins conta com 240 obras do MEC na educação",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/tocantins-conta-com-240-obras-do-mec-na-educacao",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "source": "MEC",
-          "title": "Na floresta, curiosidade das crianças vira pesquisa em escola do RS",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/na-floresta-curiosidade-das-criancas-vira-pesquisa-em-escola-do-rs",
+          "title": "Santa Catarina conta com 193 obras do MEC na educação",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/santa-catarina-conta-com-193-obras-do-mec-na-educacao",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "source": "MEC",
-          "title": "Redes de ensino ampliam ações de prevenção à violência e participação estudantil",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/redes-de-ensino-ampliam-acoes-de-prevencao-a-violencia-e-participacao-estudantil",
+          "title": "Rio Grande do Sul conta com 454 obras do MEC na educação",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/rio-grande-do-sul-conta-com-454-obras-do-mec-na-educacao",
           "summary": "Título da fonte oficial. Consulte o documento original."
         },
         {
-          "date": "2026-12-30",
-          "source": "INEP",
-          "title": "Enamed 2027: publicado edital com diretrizes e prazos para instituições de educação superior",
-          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enamed/enamed-2027-publicado-edital-com-diretrizes-e-prazos-para-instituicoes-de-educacao-superior",
+          "date": "2026-12-31",
+          "source": "MEC",
+          "title": "Roraima conta com 193 obras do MEC na educação",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/roraima-conta-com-193-obras-do-mec-na-educacao",
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: indisponível; INEP: indisponível; STJ: indisponível"
+      "status": "MEC: html; INEP: html; STJ: sem itens datados"
     },
     {
       "area": "Direito Penal",
@@ -385,7 +385,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "STJ: indisponível"
+      "status": "STJ: sem itens datados"
     },
     {
       "area": "Direito Penal Militar",
@@ -400,7 +400,7 @@
         ]
       ],
       "items": [],
-      "status": "STM: indisponível; STJ: indisponível"
+      "status": "STM: indisponível; STJ: sem itens datados"
     }
   ]
 }
