@@ -1,6 +1,6 @@
 {
   "updated": "2027-01-01",
-  "checked_at": "2027-01-01T15:12:21-03:00",
+  "checked_at": "2027-01-01T23:41:30-03:00",
   "groups": [
     {
       "area": "Energia elétrica",
@@ -199,7 +199,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html"
+      "status": "MEC: indisponível; INEP: html"
     },
     {
       "area": "Direito Civil",
@@ -338,7 +338,7 @@
           "summary": "Título da fonte oficial. Consulte o documento original."
         }
       ],
-      "status": "MEC: html; INEP: html; STJ: sem itens datados"
+      "status": "MEC: indisponível; INEP: html; STJ: sem itens datados"
     },
     {
       "area": "Direito Penal",
